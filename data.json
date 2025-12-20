@@ -1,0 +1,39 @@
+{
+    "config": {
+        "targetName": "Yuna",
+        "targetUsername": "@hokaitto",
+        "birthYear": 2000,
+        "rangeMin": 1990,  
+        "rangeMax": 2012
+    },
+    "music": {
+        "path": "Bertemu.mp3",
+        "title": "Bertemu",
+        "artist": "Stellaria"
+    },
+    "message": {
+        "header": "Happy Level Up, Idol! 🎤",
+        "content": "HBD Yuna! 🥳<br><br>Gila sih, salut banget kamu bisa <i>survive</i> digempur tugas kuliah sambil latihan perform. Semangat terus yaa!<br><br>Semoga dosen makin baik hati, revisian menjauh, dan karir idol makin bersinar. Inget istirahat, <span class='text-yellow-400 font-bold'>jangan sampe sakit!</span> Proud of you! 🔥",
+        "signature": "fans far mu, -ferdy"
+    },
+    "gallery": [
+        "1.webp",
+        "2.webp",
+        "3.webp",
+        "4.webp",
+        "5.webp",
+        "6.webp",
+        "7.webp",
+        "8.webp",
+        "9.webp",
+        "10.webp",
+        "11.webp",
+        "12.webp",
+        "13.webp",
+        "14.webp",
+        "16.webp",
+        "17.webp",
+        "18.webp",
+        "19.webp"
+    ]
+}
