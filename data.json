@@ -2,7 +2,7 @@
     "config": {
         "targetName": "Yuna",
         "targetUsername": "@hokaitto",
-        "birthYear": 2000,
+        "birthYear": 2006,
         "rangeMin": 1990,  
         "rangeMax": 2012
     },
@@ -12,9 +12,9 @@
         "artist": "Stellaria"
     },
     "message": {
-        "header": "Happy Level Up, Idol! 🎤",
-        "content": "HBD Yuna! 🥳<br><br>Gila sih, salut banget kamu bisa <i>survive</i> digempur tugas kuliah sambil latihan perform. Semangat terus yaa!<br><br>Semoga dosen makin baik hati, revisian menjauh, dan karir idol makin bersinar. Inget istirahat, <span class='text-yellow-400 font-bold'>jangan sampe sakit!</span> Proud of you! 🔥",
-        "signature": "fans far mu, -ferdy"
+        "header": "Happy Birthday!",
+        "content": "Ciee nambah tua... 🤪 Happy Birthday Yunaaa<br><br>Semoga IPK aman, job lancar, dan yang paling penting: <span class='text-yellow-400 font-bold'>JANGAN SAMPE SAKITTT!</span><br><br>Kurang-kurangin begadang ngerjain tugasnya (kalo bisa). Sehat terus ya biar bisa tetep <i>slay</i> di panggung",
+        "signature": "FROM Fans Far mu:-ferdy"
     },
     "gallery": [
         "1.webp",
